@@ -2,9 +2,9 @@ Minha pagina
 
 Minha landing page desenvolvida em React com tema dark mode / terminal, apresentando minhas habilidades, formação e projetos nas áreas de QA Automation e Back-end Development.
 
+![Preview](./preview.png)
 
-
-🔗 **[Ver online](https://seu-projeto.vercel.app)** 
+🔗 **[Ver online](https://my-page-self-rho.vercel.app)** 
 
 ---
 
@@ -37,7 +37,7 @@ Landing page single-page construída do zero com React, sem bibliotecas de UI. O
 
 ```bash
 # Clone o repositório
-git clone https://github.com/sagradev/gustavo-portfolio.git
+git clone https://github.com/sagradev/MyPage.git
 cd gustavo-portfolio
 
 # Instale as dependências
@@ -66,8 +66,8 @@ A pasta `dist/` será gerada e pode ser publicada em qualquer host estático. Pa
 | Projeto | Stack | Repositório |
 |---|---|---|
 | Relatech | React + Java/Spring | [frontend](https://github.com/sagradev/relatech-frontend) · [backend](https://github.com/sagradev/relatech-backend) |
-| OrangeHRM Tests | Cypress + POM | [ver repo](https://github.com/sagradev) |
-| Realworld App Tests | Cypress + E2E | [ver repo](https://github.com/sagradev) |
+| OrangeHRM Tests | Cypress + POM | [ver repo](https://github.com/sagradev/Login-with-Cypress.git) |
+| Realworld App Tests | Cypress + E2E | [ver repo](https://github.com/sagradev/Realworld-Project.git) |
 
 ---
 
